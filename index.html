@@ -1,0 +1,14 @@
+<input type="text" id="numero" placeholder="5548999999999">
+
+<button onclick="gerar()">gerar</button>
+
+<div id="link"></div>
+
+<script>
+    function gerar (){
+        let numero = document.getElementById('numero').value
+        let link = document.getElementById('link')
+
+        link.innerHTML = 'https://wa.me/'+numero
+    }
+</script>
